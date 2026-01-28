@@ -1,0 +1,2 @@
+F1 Score: 0.6962
+ROC AUC Score: 0.8945
